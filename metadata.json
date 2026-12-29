@@ -1,0 +1,6 @@
+{
+  "name": "Maze Race: You vs. AI",
+  "description": "A sleek dark neon arcade game where you race BFS, DFS, and A* pathfinding algorithms through randomly generated mazes and watch the AI think in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
